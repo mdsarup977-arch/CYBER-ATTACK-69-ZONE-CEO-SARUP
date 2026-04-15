@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CYBER 69 CEO SARUP – Report Portal</title>
+<style>
+    body { background: #000; color: #ff0000; font-family: 'Courier New', Courier, monospace; margin: 0; padding: 0; overflow-x: hidden; }
+    canvas { position: fixed; top: 0; left: 0; z-index: -1; }
+
+    header { text-align: center; padding: 30px; border-bottom: 2px solid #ff0000; background: rgba(0,0,0,0.9); }
+    h1 { font-size: 2.2rem; text-shadow: 0 0 10px #ff0000; margin: 0; }
+    
+    .container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 20px; }
+    
+    .card { background: rgba(20, 0, 0, 0.85); border: 1px solid #ff0000; padding: 15px; width: 300px; border-radius: 10px; box-shadow: 0 0 10px #ff0000; }
+    h2 { font-size: 1.1rem; border-bottom: 1px solid #ff0000; padding-bottom: 8px; margin-bottom: 12px; color: #fff; }
+    
+    a { display: block; color: #ff9999; text-decoration: none; margin: 4px 0; font-size: 0.85rem; transition: 0.3s; }
+    a:hover { color: #fff; text-shadow: 0 0 5px #ff0000; padding-left: 5px; }
+    
+    footer { text-align: center; padding: 20px; color: #ff0000; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<header>
+    <h1>CYBER 69 CEO SARUP</h1>
+    <p>All Official Cyber Crime & Social Media Reports</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>📘 Facebook All Reports</h2>
+        <a href="https://www.facebook.com/help/contact/295309487309948" target="_blank">Imposter Account</a>
+        <a href="https://www.facebook.com/help/contact/181439935231898" target="_blank">Defamation Report</a>
+        <a href="https://www.facebook.com/help/contact/634636770043106" target="_blank">Trademark/Copyright</a>
+        <a href="https://www.facebook.com/help/contact/274459462613911" target="_blank">Violence/Harassment</a>
+        <a href="https://www.facebook.com/help/contact/144059062408922" target="_blank">Sex Offender Report</a>
+        <a href="https://www.facebook.com/help/contact/223833027656792" target="_blank">Child Account Report</a>
+        <a href="https://www.facebook.com/help/contact/211336418880360" target="_blank">Group Violation</a>
+        <a href="https://www.facebook.com/help/contact/191122007576876" target="_blank">Page Report</a>
+        <a href="https://www.facebook.com/help/contact/317389574998690" target="_blank">18+ Content Report</a>
+        <a href="https://www.facebook.com/help/contact/260749603972907" target="_blank">Abusive Content</a>
+        <a href="https://www.facebook.com/help/contact/181283938913151" target="_blank">Child Safety Issue</a>
+    </div>
+
+    <div class="card">
+        <h2>📸 Instagram All Reports</h2>
+        <a href="https://help.instagram.com/contact/552695131608132" target="_blank">Copyright Report</a>
+        <a href="https://www.facebook.com/help/contact/295309487309948" target="_blank">Imposter Account</a>
+        <a href="https://www.facebook.com/help/contact/181439935231898" target="_blank">Defamation/Grievance</a>
+        <a href="https://help.instagram.com/contact/383637151745421" target="_blank">Report Underage</a>
+        <a href="https://help.instagram.com/contact/151081798582577" target="_blank">Report Abuse</a>
+    </div>
+
+    <div class="card">
+        <h2>🔐 Security & Others</h2>
+        <a href="https://safebrowsing.google.com/safebrowsing/report_phish/" target="_blank">Report Phishing</a>
+        <a href="https://www.virustotal.com" target="_blank">Virus/Malware Scan</a>
+        <a href="https://www.tiktok.com/legal/report/copyright" target="_blank">TikTok Copyright</a>
+        <a href="https://www.police.gov.bd" target="_blank">BD Cyber Crime Police</a>
+    </div>
+</div>
+
+<footer>
+    © 2026 CYBER 69 CEO SARUP | All Rights Reserved
+</footer>
+
+<script>
+    const canvas = document.getElementById('matrix');
+    const ctx = canvas.getContext('2d');
+    canvas.height = window.innerHeight;
+    canvas.width = window.innerWidth;
+    const letters = "01CYBER69SARUP";
+    const fontSize = 16;
+    const columns = canvas.width / fontSize;
+    const drops = Array(Math.floor(columns)).fill(1);
+
+    function draw() {
+        ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = "#ff0000";
+        ctx.font = fontSize + "px monospace";
+        for (let i = 0; i < drops.length; i++) {
+            const text = letters.charAt(Math.floor(Math.random() * letters.length));
+            ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+            if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) drops[i] = 0;
+            drops[i]++;
+        }
+    }
+    setInterval(draw, 33);
+</script>
+
+</body>
+</html>
